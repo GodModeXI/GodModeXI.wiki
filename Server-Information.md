@@ -1,0 +1,21 @@
+- --server godmode.ddns.net
+- 75/75 cap
+- Treasures of Aht Urgan content level
+- FoV enabled
+- GoV enabled
+- Survival Guide Teleports Enabled
+- Limit Breaks are infused with the Main Scenario Quest (Forced)
+- No Subjobs or advanced jobs until you complete the Main Story Quest.
+- Normal exp rates
+- Trusts Enabled but limited to 5 (as you Rebirth the amount simultaneously allowed will reduce by one until there is only 1 allowed.)
+    - Ferreous Coffin
+    - Valaineral
+    - Shantotto II
+    - Rainmard
+    - Monberaux
+- Move speed is doubled.
+- Craft rates are 9x
+- All crafts can go max.
+- Fishing is on, but probably doesn't work completely.
+- Era Treasure Hunter style. (tag and set, no proc system)
+- Lotteries are set to always spawn.
