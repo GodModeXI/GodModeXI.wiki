@@ -1,0 +1,20 @@
+Players can use the !hub command to be teleported to a utility hub.
+- Homepoint / Survival Guide 
+- Exp camp fast travel book
+- Cheat Code book that will do the following:
+    - Cap skills
+    - Add all spells
+    - Add all Songs
+    - Add Cor Rolls
+    - Add some PUP attachments
+    - Add all mounts
+    - Add all Chairs
+    - Unlock all Weaponskills
+    - Complete Rise of the Zilart
+    - Complete COP
+    - Set Rank to 10
+    - Unlock Homepoint Teleports
+    - Unlock Survival Guide Teleports
+- Armoury
+    - Crate that gives you a custom gear shop based on your Job and Level.
+    - Cost increases as you level (adds earlier difficulty that eases as you build gil) 
