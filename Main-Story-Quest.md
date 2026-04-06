@@ -1,4 +1,4 @@
-⁜ On GodMode there is a narrative driven Main Story Quest. (MSQ)
+⁜ On GodMode there is a narrative driven Main Story Quest. (MSQ)<br>
 ⁜ Phoenix in Valhalla (Heaven) has chosen you to be a vessel of power.
 
 <details>
