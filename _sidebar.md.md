@@ -1,6 +1,6 @@
 ### **GodModeXI Wiki**
 
-* [[Home Page]]
+* [Home Page](https://godmodexi.github.io/GodModeXI/)
 * [[Server Information]]
 * [[Player Hub]]
 * [[Main Story Quest]]
