@@ -1,4 +1,4 @@
-Players can use the !hub command to be teleported to a utility hub.
+Players can use the **!hub** command to be teleported to a utility hub.
 - Homepoint / Survival Guide 
 - Exp camp fast travel book
 - Cheat Code book that will do the following:
