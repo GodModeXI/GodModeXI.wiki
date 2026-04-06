@@ -1,4 +1,4 @@
-### Welcome to the GodModeXI wiki!
+### **Welcome to the GodModeXI wiki!**
 
 * [[Server Information]]
 * [[Player Hub]]
