@@ -1,4 +1,4 @@
-### **GodModeXI Wiki**
+### **Navigation**
 
 * [[Home]]
 * [[Server Information]]
