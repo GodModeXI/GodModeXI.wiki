@@ -4,8 +4,3 @@
 
 ### Social
 **[Join Discord](https://discord.gg/StfcYxSNDM)**<br>
-
-### Other Info
-* [[Server Information]]
-* [[Player Hub]]
-* [[Main Story Quest]]
