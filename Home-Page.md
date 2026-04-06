@@ -4,3 +4,7 @@
 
 GodMode is a 75/75 Custom Content FFXI Private server.<br>
 Exceed the limits and obtain Godhood.
+
+* [[Server Information]]
+* [[Player Hub]]
+* [[Main Story Quest]]
