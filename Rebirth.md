@@ -1,0 +1,23 @@
+### GodMode Rebirth System
+* Upon Completion of the [[Main Story Quest]] the player gains access to the Rebirth system.
+* Like many New Game+ or Prestige systems, this allows you to reset a job to level 1 but with permanent stat boosts and minor QoL penalties.
+
+### How It Works
+1. Using `!valhalla` teleport to Phoenix.
+2. While on a level 75 job, with 30+ merits, trade 1 gil.
+3. Phoenix will take your merits and your job will be reborn.
+
+### What do I gain?
+* **Max HP Boost** ⇒ (Rebirth Count * 5) _(caps at 500%)_
+* **Max MP Boost** ⇒ (Rebirth Count * 5) _(caps at 500%)_
+* **STR Boost** ⇒ (Rebirth Count * 2) _(caps at 200)_
+* **DEX Boost** ⇒ (Rebirth Count * 2) _(caps at 200)_
+* **VIT Boost** ⇒ (Rebirth Count * 2) _(caps at 200)_
+* **AGI Boost** ⇒ (Rebirth Count * 2) _(caps at 200)_
+* **INT Boost** ⇒ (Rebirth Count * 2) _(caps at 200)_
+* **MND Boost** ⇒ (Rebirth Count * 2) _(caps at 200)_
+* **CHR Boost** ⇒ (Rebirth Count * 2) _(caps at 200)_
+* **REGAIN** ⇒ (Rebirth Count * 0.1) _(clamps to whole numbers. 10th Rebirth will add 1. Caps at 10)_
+* **REFRESH** ⇒ (Rebirth Count * 0.5) _(clamps to whole numbers. 2 Rebirths is 1 Refresh. Caps at 50)_
+* **REGEN** ⇒ (Rebirth Count) _(Caps at 100)_
+* **Rebirth Tokens** ⇒ (10 tokens per Rebirth) _(Currency for future content)_
