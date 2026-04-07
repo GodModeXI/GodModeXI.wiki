@@ -5,7 +5,11 @@
 ### How It Works
 1. Using `!valhalla` teleport to Phoenix.
 2. While on a level 75 job, with 30+ merits, trade 1 gil.
-3. Phoenix will take your merits and your job will be reborn.
+3. Phoenix will take your merits and your job will be reborn resetting to level 1.
+> NOTE: This is unique to the individual job and only takes effect at level 75.<br>
+> The Bonuses and Penalties are not globally applied across all jobs and levels.<br>
+> This content is designed to extend the player into higher level content outside of gear levels.<br>
+> This also allows expanding endgame zones and mobs and encourages teamplay to push the limits.
 
 ### What do I gain?
 * **Max HP Boost** ⇒ (Rebirth Count * 5) _(caps at 500%)_
@@ -21,3 +25,7 @@
 * **REFRESH** ⇒ (Rebirth Count * 0.5) _(clamps to whole numbers. 2 Rebirths is 1 Refresh. Caps at 50)_
 * **REGEN** ⇒ (Rebirth Count) _(Caps at 100)_
 * **Rebirth Tokens** ⇒ (10 tokens per Rebirth) _(Currency for future content)_
+
+### Penalties
+* Trust limitations
+    * Each Rebirth reduces the allowable trust count by 1, locking at 1 trust allowed on your 5th Rebirth.
