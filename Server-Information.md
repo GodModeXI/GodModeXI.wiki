@@ -7,7 +7,7 @@
 - Limit Breaks are infused with the [[Main Story Quest]] (Forced)
 - No Subjobs or advanced jobs until you complete the [[Main Story Quest]]
 - Normal exp rates
-- Trusts Enabled but limited to 5 (as you Rebirth the amount simultaneously allowed will reduce by one until there is only 1 allowed.)
+- Trusts Enabled but limited to 5 <br>(see [[Rebirth]] for penalties)<br> (Trusts are custom)
     - Ferreous Coffin
     - Valaineral
     - Shantotto II
