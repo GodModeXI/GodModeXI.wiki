@@ -53,6 +53,6 @@
 - As a reward for your bravery, Phoenix gives you God Power which gives you all the advanced jobs and unlocks subjob capabilities.
 - Phoenix give you !valhalla so that you can return any time you please.
 - Main Quest Complete.
-- At this time you can bring any level 75 job to Phoenix and give him 1,000,000 gil and you will be reset to level 1 with permanent stat boosts.
+- At this time you can bring any level 75 job to Phoenix and give him 1 gil and 30 merits, and you will be reset to level 1 with permanent stat boosts.
 
 </details>
