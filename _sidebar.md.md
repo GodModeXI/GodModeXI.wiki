@@ -6,3 +6,4 @@
 * [[Main Story Quest]]
 * [[Commands]]
 * [[Rebirth]]
+* [[Quality of Life Changes]]
