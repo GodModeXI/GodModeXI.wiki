@@ -18,3 +18,8 @@ Players can use the `!hub` command to be teleported to a utility hub.
 - Armoury
     - Crate that gives you a custom gear shop based on your Job and Level.
     - Cost increases as you level (adds earlier difficulty that eases as you build gil) 
+- Orb Guy
+    - Sells Orbs normally held by Shami in Port Jeuno.
+    - Trade back the worn orb for 50% of your gil back.
+- Nomad Moogle
+    - Normal Nomad moogle.
