@@ -7,6 +7,7 @@
 * `!posfix` ⇒ If you are getting stuck at downloading data, ask someone in game to fix your position so a fresh login can be used.
 * `!givepearl` ⇒ If your new character doesn't automatically get a server linkpearl, this will remedy that.
 * `!fasttravel` ⇒ Allows you to teleport to almost any zone at the default location. (Use !fasttravel {auto translated phrase})
+* `!signet` ⇒ Adds Signet/Sanction/Ionis based on the region you are in.
 
 ### Fun stuff
 * `!costume` ⇒ Temporarily change your appearance.
