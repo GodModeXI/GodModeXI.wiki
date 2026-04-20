@@ -21,5 +21,7 @@ Players can use the `!hub` command to be teleported to a utility hub.
 - Orb Guy
     - Sells Orbs normally held by Shami in Port Jeuno.
     - Trade back the worn orb for 50% of your gil back.
+- [Aug Lady](https://github.com/GodModeXI/GodModeXI/wiki/Custom-Augmentation)
+    - A lady that augs stufff
 - Nomad Moogle
     - Normal Nomad moogle.
