@@ -24,7 +24,7 @@
 * **REGAIN** ⇒ (Rebirth Count * 0.1) _(clamps to whole numbers. 10th Rebirth will add 1. Caps at 10)_
 * **REFRESH** ⇒ (Rebirth Count * 0.1) _(clamps to whole numbers. 10th Rebirth will add 1. Caps at 10)_
 * **REGEN** ⇒ (Rebirth Count * 0.1) _(clamps to whole numbers. 10th Rebirth will add 1. Caps at 10)_
-* **Rebirth Tokens** ⇒ (10 tokens per Rebirth) _(Currency for future content)_
+* **Rebirth Tokens** ⇒ (10 tokens per Rebirth) _(Used in JSE Augs)_
 <img width="119" height="185" alt="image" src="https://github.com/user-attachments/assets/dca80215-5056-4cb6-818e-8495e32de54c" />
 
 ### Penalties
