@@ -1,4 +1,4 @@
-- --server godmode.ddns.net
+- --server 169.136.192.71
 - 75/75 cap
 - Treasures of Aht Urgan content level
 - FoV enabled
