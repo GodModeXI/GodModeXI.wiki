@@ -1,5 +1,5 @@
 Players can use the `!hub` command to be teleported to a utility hub.
-<img width="1682" height="918" alt="image" src="https://github.com/user-attachments/assets/3ccf0bc0-6539-4cf5-a307-a125b10018b9" />
+<img width="1600" height="900" alt="image" src="https://github.com/user-attachments/assets/3ccf0bc0-6539-4cf5-a307-a125b10018b9" />
 
 - Homepoint / Survival Guide 
 - Exp camp fast travel book
