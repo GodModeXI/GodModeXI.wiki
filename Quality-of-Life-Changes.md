@@ -17,6 +17,25 @@
         * Mix: Life Water / Mix: Samson's Strength / Mix: Dragon Shield / Mix: Elemental Power
     * Shantotto II
         * Not a dang thing.
+* ENMs cooldowns are reduced to 1 hour.
+
+# Content Related
+* Due to the changes with SE on Limbus, The AF upgrade Items have been moved to the ENMs in Promyvion.
+
+## Spire of Holla - ENM Simulant
+
+| Drop Slot | 1 | Drop Slot | 2 | Drop Slot | 3 |
+| --- | --- | --- | --- | --- | --- |
+| **Material** | **Weight** | **Material** | **Weight** | **Material** | **Weight** |
+| Argyro Rivet | 16.60% | Square of Ecarlate Cloth | 16.60% | Ancient Beast Coin | 100% |
+| Ancient Brass Ingot | 16.60% | Utopian Gold Thread | 16.60% | Ancient Beast Coin | 100% |
+| Spool of Benedict Yarn | 16.60% | Square of Benedict Silk | 16.60% | Ancient Beast Coin | 100% |
+| Spool of Diabolic Yarn | 16.60% | Square of Diabolic Silk | 16.60% | Ancient Beast Coin | 100% |
+| Square of Cardinal Cloth | 16.60% | Spool of Ruby Silk Thread | 16.60% | Ancient Beast Coin | 100% |
+| Spool of Light Filament | 16.60% | Square of Supple Skin | 16.60% | | |
+| None | 0.40% | None | 0.40% | | |
+
+
 
 
  
