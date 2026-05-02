@@ -22,8 +22,8 @@
 * **MND Boost** ⇒ (Rebirth Count * 2) _(caps at 200)_
 * **CHR Boost** ⇒ (Rebirth Count * 2) _(caps at 200)_
 * **REGAIN** ⇒ (Rebirth Count * 0.1) _(clamps to whole numbers. 10th Rebirth will add 1. Caps at 10)_
-* **REFRESH** ⇒ (Rebirth Count * 0.5) _(clamps to whole numbers. 2 Rebirths is 1 Refresh. Caps at 50)_
-* **REGEN** ⇒ (Rebirth Count) _(Caps at 100)_
+* **REFRESH** ⇒ (Rebirth Count * 0.1) _(clamps to whole numbers. 10th Rebirth will add 1. Caps at 10)_
+* **REGEN** ⇒ (Rebirth Count * 0.1) _(clamps to whole numbers. 10th Rebirth will add 1. Caps at 10)_
 * **Rebirth Tokens** ⇒ (10 tokens per Rebirth) _(Currency for future content)_
 <img width="119" height="185" alt="image" src="https://github.com/user-attachments/assets/dca80215-5056-4cb6-818e-8495e32de54c" />
 
