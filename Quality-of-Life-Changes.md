@@ -35,7 +35,32 @@
 | Spool of Light Filament | 16.60% | Square of Supple Skin | 16.60% | | |
 | None | 0.40% | None | 0.40% | | |
 
+## Spire of Dem - ENM You Are What You Eat
 
+| Drop Slot | 1 | Drop Slot | 2 | Drop Slot | 3 |
+| --- | --- | --- | --- | --- | --- |
+| **Material** | **Weight** | **Material** | **Weight** | **Material** | **Weight** |
+| White Rivet | 16.60% | Chunk of Snowy Cement | 16.60% | Ancient Beast Coin | 100% |
+| Black Rivet | 16.60% | Dark Orichalcum Ingot | 16.60% | Ancient Beast Coin | 100% |
+| Fetid Lanolin Cube | 16.60% | Square of Smalt Leather | 16.60% | Ancient Beast Coin | 100% |
+| Square of Brown Doeskin | 16.60% | Spool of Coiled Yarn | 16.60% | Ancient Beast Coin | 100% |
+| Square of Charcoal Cotton | 16.60% | Spool of Chameleon Yarn | 16.60% | Ancient Beast Coin | 100% |
+| Sheet of Kurogane | 16.60% | Spool of Scarlet Odoshi | 16.60% | | |
+| None | 0.40% | None | 0.40% | | |
+
+## Spire of Mea - ENM Playing Host
+
+| Drop Slot | 1 | Drop Slot | 2 | Drop Slot | 3 |
+| --- | --- | --- | --- | --- | --- |
+| **Material** | **Weight** | **Material** | **Weight** | **Material** | **Weight** |
+| Pot of Ebony Lacquer | 12.50% | Plaited Cord | 12.50% | Ancient Beast Coin | 100% |
+| Blue Rivet | 12.50% | Sheet of Cobalt Mythril | 12.50% | Ancient Beast Coin | 100% |
+| Square of Astral Leather | 12.50% | Spool of Glittering Yarn | 12.50% | Ancient Beast Coin | 100% |
+| Square of Flameshun Cloth | 12.50% | Spool of Luminian Thread | 12.50% | Ancient Beast Coin | 100% |
+| Square of Canvas Toile | 12.50% | Spool of Silkworm Thread | 12.50% | Ancient Beast Coin | 100% |
+| Square of Curduroy Cloth | 12.50% | Pantin Wire | 12.50% | | |
+| Gold Stud | 12.50% | Square of Filet Lace | 12.50% | | |
+| Electrum Stud | 12.50% | Square of Brilliantine | 12.50% | | |
 
 
  
