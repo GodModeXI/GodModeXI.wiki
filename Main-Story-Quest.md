@@ -1,5 +1,7 @@
 ⁜ On GodMode there is a narrative driven Main Story Quest. (MSQ)<br>
 ⁜ Phoenix in Valhalla (Heaven) has chosen you to be a vessel of power.
+<img width="876" height="767" alt="image" src="https://github.com/user-attachments/assets/3f35ec8d-5639-41ff-aef0-07109a7bf16e" />
+
 
 <details>
 <summary>Chapter 1. Whispers (level 1)</summary>
