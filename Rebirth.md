@@ -25,7 +25,9 @@
 * **REFRESH** ⇒ (Rebirth Count * 0.5) _(clamps to whole numbers. 2 Rebirths is 1 Refresh. Caps at 50)_
 * **REGEN** ⇒ (Rebirth Count) _(Caps at 100)_
 * **Rebirth Tokens** ⇒ (10 tokens per Rebirth) _(Currency for future content)_
+<img width="119" height="185" alt="image" src="https://github.com/user-attachments/assets/dca80215-5056-4cb6-818e-8495e32de54c" />
 
 ### Penalties
 * Trust limitations
     * Each Rebirth reduces the allowable trust count by 1, locking at 1 trust allowed on your 5th Rebirth.
+<img width="476" height="24" alt="image" src="https://github.com/user-attachments/assets/c8b53286-0407-4f83-9f90-a5876e90071c" />
