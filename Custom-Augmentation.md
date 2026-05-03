@@ -1,6 +1,6 @@
 ## Aug Lady
 ### AF+1 and Relic+1
-Every Rebirth you do gives you 10 Rebirth tokens, trade a +1 AF or Relic piece to her while having 10 Rebirth Tokens and she will aug the gear. <br>Each piece can be auged 10 times. (10 x 5 = 50. 500 rebirth tokens for a whole set. you can rebirth a job 100 times. 10 X 100 = 1000.)
+Every Rebirth you do gives you 10 Rebirth tokens, trade a +1 AF or +1 Relic piece to her while having 10 Rebirth Tokens and she will aug the gear. <br>Each piece can be auged 10 times. (10 x 5 = 50. 500 rebirth tokens for a whole set. you can rebirth a job 100 times. 10 X 100 = 1000.)
 > WARNING! Only trade one at a time. the trade will take the first pc it finds in the table and aug it and will eat anything else you trade with it.
 * Warrior
     * ACC / Damage Taken / Haste / Double Attack
