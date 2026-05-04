@@ -1,4 +1,7 @@
 # **Job Adjustments**
+### Dancer
+* Saber Dance adds 100% Double Attack and decays 1% per second to 20% .
+* Fan Dands adds 100% physical damage reduction and decays by 1% per second down to 20%.
 ### Ninja
 * Ninjitsu no longer requires tools to cast.
 * Mijin Gakure doesn’t kill you anymore and is equal to 100% of your HP.
