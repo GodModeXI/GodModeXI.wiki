@@ -1,4 +1,12 @@
 # **Job Adjustments**
+### White Mage
+* Devotion and Martyr no longer delete the players HP, only restores to the target.
+### Red Mage
+* Convert JP enhancement is part of the base kit.
+### Paladin
+* Shield Bash JP enhancement is part of the base kit.
+### Dragoon
+* Spirit Surge doesn't eat your Wyvern.
 ### Dancer
 * Saber Dance adds 100% Double Attack and decays 1% per second to 20% .
 * Fan Dands adds 100% physical damage reduction and decays by 1% per second down to 20%.
