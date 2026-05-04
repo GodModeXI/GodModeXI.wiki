@@ -1,4 +1,4 @@
-# **Job related**
+# **Job Adjustments**
 ### Ninja
 * Ninjitsu no longer requires tools to cast.
 * Mijin Gakure doesn’t kill you anymore and is equal to 100% of your HP.
@@ -25,6 +25,9 @@
 
 ### Warrior
 * Berserk and Defender durations are increased to 5 minutes so they can be used full time as stances.
+
+### Black Mage
+* Manawall duration increased to 10 minutes. (Can be on full time)
 
 # **Content Related**
 * Avatar trial BCNMs (Trial by Fire, etc) do not require tuning forks.
