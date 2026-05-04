@@ -1,6 +1,25 @@
 # Job related
+## Ninja
 * Ninjitsu no longer requires tools to cast.
+* Mijin Gakure doesn’t kill you anymore and is equal to 100% of your HP.
+* Sange duration increased to 180 and can be used full time. 
+## Corsair
+
+## Monk
 * Mantra passes your Rebirth boosts to the party temporarily instead of yourself
+## Geomancer
+> Since Geo does not have AF, the following innate adjustments were made
+* Loupan DT increased from -50% to -75%
+* Loupon HP loss calc adjusted.
+    * Old : level / 4 - bolster 
+    * New : level / 10 - bolster
+## Rune Fencer
+> Since Run does not have AF, the following innate adjustments have been made
+* Vivacious pulse always restores MP even without Tenebrae.
+* Dimidiation will add damage based on enmity mirroring the formula from Atonement.
+* Rune enhancement JP power is part of the base kit. 
+## Warrior
+* Berserk and Defender durations are increased to 5 minutes so they can be used full time as stances.
 
 # Content Related
 * Avatar trial BCNMs (Trial by Fire, etc) do not require tuning forks.
