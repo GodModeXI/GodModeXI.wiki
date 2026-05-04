@@ -5,6 +5,7 @@
 * Sange duration increased to 180 and can be used full time. 
 
 ### Corsair
+* Quickdraw no longer requires cards, or even a ranged weapon.
 
 ### Monk
 * Mantra passes your Rebirth boosts to the party temporarily instead of yourself
