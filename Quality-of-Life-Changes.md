@@ -42,10 +42,6 @@
 ### Black Mage
 * Manawall duration increased to 10 minutes. (Can be on full time)
 
-# **Content Related**
-* Avatar trial BCNMs (Trial by Fire, etc) do not require tuning forks.
-* Einjerhar is available without ToAU missions. 
-
 # **Combat Related**
 * The trusts available have been modified to do 1 round of buffs on initial cast.
     * Ferreous Coffin
@@ -58,10 +54,13 @@
         * Mix: Life Water / Mix: Samson's Strength / Mix: Dragon Shield / Mix: Elemental Power
     * Shantotto II
         * Not a dang thing.
-* ENMs cooldowns are reduced to 1 hour.
 
 # **Content Related**
-* Due to the changes with SE on Limbus, The AF upgrade Items have been moved to the ENMs in Promyvion.
+* ENMs cooldowns are reduced to 1 hour.
+* Avatar trial BCNMs (Trial by Fire, etc) do not require tuning forks.
+* Einjerhar is available without ToAU missions. 
+
+> Due to the changes with SE on Limbus, The AF upgrade Items have been moved to the ENMs in Promyvion.
 
 ## Spire of Holla - ENM Simulant
 
