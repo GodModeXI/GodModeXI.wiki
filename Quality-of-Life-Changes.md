@@ -1,4 +1,6 @@
 # **Job Adjustments**
+### All Jobs
+* Job Abilities over 75 have been brought down to 75. 
 ### White Mage
 * Devotion and Martyr no longer delete the players HP, only restores to the target.
 ### Red Mage
@@ -42,6 +44,7 @@
 
 # **Content Related**
 * Avatar trial BCNMs (Trial by Fire, etc) do not require tuning forks.
+* Einjerhar is available without ToAU missions. 
 
 # **Combat Related**
 * The trusts available have been modified to do 1 round of buffs on initial cast.
