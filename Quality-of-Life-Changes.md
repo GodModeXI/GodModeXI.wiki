@@ -21,7 +21,7 @@
 * Quickdraw no longer requires cards, or even a ranged weapon.
 
 ### Monk
-* Mantra passes your Rebirth boosts to the party temporarily instead of yourself
+* Mantra passes your Rebirth HP boost to the party temporarily instead of yourself
 
 ### Geomancer
 > Since Geo does not have AF, the following innate adjustments were made
