@@ -1,6 +1,6 @@
 # **Job Adjustments**
 ### All Jobs
-* Job Abilities over 75 have been brought down to 75. 
+* Job Abilities over 75 have been brought down to 75. (Not Spells)
 ### White Mage
 * Devotion and Martyr no longer delete the players HP, only restores to the target.
 ### Red Mage
