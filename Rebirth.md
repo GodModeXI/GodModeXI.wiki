@@ -29,5 +29,12 @@
 
 ### Penalties
 * Trust limitations
-    * Each Rebirth reduces the allowable trust count by 1, locking at 1 trust allowed on your 5th Rebirth.
+    * Every fifth Rebirth reduces the allowable trust count.<br>
+        * 0-4 Rebirths you can have 5 trusts at a time.<br>
+        * 5-9 Rebirths you can have 4 trusts at a time.<br>
+        * 10-14 Rebirths you can have 3 trusts at a time.<br>
+        * 15-19 Rebirths you can have 2 trusts at a time.<br>
+        * 20-24 Rebirths you can have 1 trust.<br>
+        * 25-100 Rebirths you can't use trusts.<br>
+
 <img width="476" height="24" alt="image" src="https://github.com/user-attachments/assets/c8b53286-0407-4f83-9f90-a5876e90071c" />
